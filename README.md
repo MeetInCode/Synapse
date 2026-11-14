@@ -124,22 +124,8 @@ Synapse delivers personalized cognitive training through gamified sessions that 
 
 * [🔗 Live Demo](https://synapse-nu.vercel.app)
 * [▶️ Video Demo](https://www.youtube.com/watch?v=0Ci96IW9-Qw&feature=youtu.be)
-* [💻 GitHub Repository](https://github.com/HackWidMaddy/synapse)
 
----
-
-## 👥 Created By
-
-**Madhav Shah**
-U.S. Gov Hall of Fame | NASA & WHO LoA | SPIT ’27 | CSNP | Red Team | Malware Dev | CVE-2024-57522 | 6x Hackathon Winner | Intern @Barclays
-📧 [madhav.shah24@spit.ac.in](mailto:madhav.shah24@spit.ac.in)
-
-**Kush Tejani**
-Full-Stack Developer | AI & IoT Innovator | Hackathon Builder
-
-**Meet Mehta**
-Early-Career Data Scientist | ML & Deep Learning | 4x Hackathon Winner | Content Writer @Medium
-
+*
 ---
 
 > 🧩 Synapse connects minds, builds futures, and transforms cognitive care — one child at a time.
